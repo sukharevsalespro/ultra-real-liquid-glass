@@ -4,7 +4,13 @@
 
 Стеклянные кнопки, панели и переключатели для **React 18 и 19**. Кромка преломляет фон, блик следует за курсором, а кнопка пружинит при нажатии.
 
-[Скачать песочницу одним файлом](https://github.com/sukharevsalespro/ultra-real-liquid-glass/releases/download/v0.0.0-preview.1/standalone.html) · [Скачать библиотеку](https://github.com/sukharevsalespro/ultra-real-liquid-glass/releases/download/v0.0.0-preview.1/ultra-real-liquid-glass-0.0.0.tgz) · [Примеры и API](docs/api.md) · [English](#english)
+<p align="center">
+<a href="https://github.com/sukharevsalespro/ultra-real-liquid-glass/releases/download/v0.0.0-preview.1/ultra-real-liquid-glass-0.0.0.tgz"><img alt="ПАКЕТ · TGZ" width="120" height="26" src="docs/badges/library.svg"></a> <a href="https://github.com/sukharevsalespro/ultra-real-liquid-glass/releases/download/v0.0.0-preview.1/standalone.html"><img alt="ПЕСОЧНИЦА · HTML" width="160" height="26" src="docs/badges/sandbox.svg"></a><br>
+<a href="https://github.com/sukharevsalespro/ultra-real-liquid-glass/blob/main/packages/ultra-real-liquid-glass/README.md"><img alt="REACT · 18 · 19" width="137" height="26" src="docs/badges/react.svg"></a> <a href="https://github.com/sukharevsalespro/ultra-real-liquid-glass/blob/main/LICENSE"><img alt="ЛИЦЕНЗИЯ · MIT" width="143" height="26" src="docs/badges/license.svg"></a><br>
+<a href="https://github.com/sukharevsalespro/ultra-real-liquid-glass/blob/main/docs/api.md"><img alt="ДОКУМЕНТАЦИЯ · API" width="186" height="26" src="docs/badges/api.svg"></a>
+</p>
+
+<p align="center"><a href="#english">English</a></p>
 
 ## Попробовать без установки
 
