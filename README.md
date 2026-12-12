@@ -1,6 +1,6 @@
 # Ultra Real Liquid Glass
 
-![Стеклянная кнопка и линза преломляют цветные полосы](docs/glass-motion.webp)
+![Стеклянная кнопка и линза преломляют цветные полосы](docs/glass-webgl-fhd.webp)
 
 [Скачать видео · Full HD · 144 кадра/с](https://github.com/sukharevsalespro/ultra-real-liquid-glass/raw/refs/heads/main/docs/glass-1080p144.mp4)
 
