@@ -1,0 +1,58 @@
+{
+  "name": "ultra-real-liquid-glass",
+  "version": "0.0.0",
+  "description": "Physically plausible liquid glass for React: refraction, dispersion, specular highlights and spring response.",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./webgl": {
+      "types": "./dist/webgl.d.ts",
+      "default": "./dist/webgl.js"
+    },
+    "./package.json": "./package.json",
+    "./tuner": {
+      "types": "./dist/tuner.d.ts",
+      "default": "./dist/tuner.js"
+    },
+    "./demo-board": {
+      "types": "./dist/demo-board.d.ts",
+      "default": "./dist/demo-board.js"
+    }
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json --noEmit && tsc -p tsconfig.test.json --noEmit",
+    "test": "vitest run",
+    "build": "tsup",
+    "size": "size-limit",
+    "prepack": "tsup"
+  },
+  "peerDependencies": {
+    "react": "^18.0.0 || ^19.0.0",
+    "react-dom": "^18.0.0 || ^19.0.0"
+  },
+  "devDependencies": {
+    "@size-limit/preset-small-lib": "^14.3.0",
+    "@testing-library/dom": "^10.4.2",
+    "@testing-library/react": "^16.3.3",
+    "@testing-library/user-event": "^14.6.14",
+    "@types/node": "catalog:",
+    "@types/react": "catalog:",
+    "@types/react-dom": "catalog:",
+    "happy-dom": "^21.0.4",
+    "react": "catalog:",
+    "react-dom": "catalog:",
+    "size-limit": "^14.3.0",
+    "typescript": "catalog:",
+    "vitest": "^5.1.2"
+  },
+  "license": "MIT"
+}

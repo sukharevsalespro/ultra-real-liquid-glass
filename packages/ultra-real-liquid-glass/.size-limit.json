@@ -1,0 +1,28 @@
+[
+  {
+    "name": "core: Glass, GlassProvider, useGlass (springs included)",
+    "path": "dist/index.js",
+    "import": "{ Glass, GlassProvider, useGlass }",
+    "gzip": true,
+    "limit": "15 kB",
+    "ignore": [
+      "./webgl.js"
+    ]
+  },
+  {
+    "name": "main entry: core and every component",
+    "path": "dist/index.js",
+    "entry": "index",
+    "gzip": true,
+    "limit": "24 kB",
+    "ignore": [
+      "./webgl.js"
+    ]
+  },
+  {
+    "name": "webgl: lazy entry",
+    "path": "dist/webgl.js",
+    "entry": "webgl",
+    "gzip": true
+  }
+]

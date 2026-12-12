@@ -1,0 +1,257 @@
+.harness {
+  margin: 0;
+  max-width: none;
+  padding: 0;
+  font-family: system-ui, sans-serif;
+}
+
+/* The bench: one glass at a fixed place over one backdrop. All of it in CSS px. */
+.bench {
+  position: relative;
+  width: 360px;
+  height: 300px;
+  overflow: hidden;
+  background: #fff;
+}
+
+.backdrop {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+/*
+ * Position encoded in colour, read back by core-pixels.ts. Red rises by 255 over 128 px and
+ * tells which 16 px period a pixel is in; green rises by 255 over each 16 px period and places
+ * it within the period to a sixteenth of a pixel. The ramps start 40 px into the bench.
+ */
+.backdrop-ramp,
+.backdrop-ramp-y {
+  background-blend-mode: screen, normal;
+  background-repeat: no-repeat;
+}
+
+.backdrop-ramp {
+  left: 40px;
+  background-image:
+    linear-gradient(to right, rgb(0 0 0) 0, rgb(255 0 0) 128px),
+    repeating-linear-gradient(to right, rgb(0 0 0) 0, rgb(0 255 0) 16px);
+}
+
+.backdrop-ramp-y {
+  top: 40px;
+  background-image:
+    linear-gradient(to bottom, rgb(0 0 0) 0, rgb(255 0 0) 128px),
+    repeating-linear-gradient(to bottom, rgb(0 0 0) 0, rgb(0 255 0) 16px);
+}
+
+.backdrop-stripes {
+  background: repeating-linear-gradient(to right, #000 0 4px, #fff 4px 8px);
+}
+
+.backdrop-flat {
+  background: rgb(128 128 128);
+}
+
+.backdrop-grid {
+  background:
+    linear-gradient(#1d2433 1px, transparent 1px) 0 0 / 20px 20px,
+    linear-gradient(to right, #1d2433 1px, transparent 1px) 0 0 / 20px 20px,
+    #f3efe6;
+}
+
+.backdrop-text {
+  box-sizing: border-box;
+  padding: 14px 18px;
+  overflow: hidden;
+  background: #fbf8f1;
+  color: #15171c;
+  font: 15px/1.45 Georgia, 'Times New Roman', serif;
+}
+
+.backdrop-text p {
+  margin: 0 0 10px;
+}
+
+.bench-glass {
+  position: absolute;
+  top: 60px;
+  left: 60px;
+  display: grid;
+  place-items: center;
+  color: #10131a;
+  font: 600 15px/1 system-ui, sans-serif;
+}
+
+/* For reading positions out of the rim: the inner shade would darken the colours that encode them. */
+.bench-unshaded [data-glass-lens] {
+  box-shadow: none !important;
+}
+
+/* The gallery: every figure over every backdrop, for screenshots and for looking at. */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+  gap: 0;
+  background: #0d0f14;
+}
+
+.gallery-cell {
+  position: relative;
+  height: 320px;
+  overflow: hidden;
+}
+
+.gallery-cell > figcaption {
+  position: absolute;
+  right: 10px;
+  bottom: 8px;
+  padding: 2px 6px;
+  background: rgb(0 0 0 / 0.55);
+  color: #fff;
+  font: 11px/1.4 ui-monospace, monospace;
+}
+
+.gallery-figures {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: grid;
+  grid-template-columns: auto auto;
+  align-content: center;
+  justify-content: center;
+  align-items: center;
+  gap: 22px 18px;
+}
+
+.gallery-pill {
+  display: grid;
+  place-items: center;
+  width: 168px;
+  height: 52px;
+  border: 0;
+  background: none;
+  font: 600 15px/1 system-ui, sans-serif;
+}
+
+/* Over a backdrop it reads (WebGL) the core colours the text itself; a colour set here would win. */
+.gallery-pill:not([data-glass-renderer='webgl']) {
+  color: inherit;
+}
+
+.gallery-round {
+  display: grid;
+  place-items: center;
+  width: 64px;
+  height: 64px;
+  font: 500 26px/1 system-ui, sans-serif;
+}
+
+.gallery-card {
+  grid-column: 1 / -1;
+  box-sizing: border-box;
+  width: 250px;
+  height: 132px;
+  padding: 18px 20px;
+  font: 500 13px/1.3 system-ui, sans-serif;
+}
+
+.gallery-card strong {
+  display: block;
+  margin-top: 6px;
+  font: 700 44px/1 system-ui, sans-serif;
+  letter-spacing: -0.02em;
+}
+
+.gallery-dark {
+  color: #fff;
+}
+
+.gallery-light {
+  color: #10131a;
+}
+
+/* Readability over a backdrop the WebGL renderer reads: no colour set on the glass. */
+.readable .readable-pill,
+.readable .readable-round,
+.readable .readable-card {
+  position: absolute;
+  display: grid;
+  place-items: center;
+}
+
+.readable .readable-pill {
+  top: 36px;
+  left: 30px;
+  width: 168px;
+  height: 52px;
+  border: 0;
+  background: none;
+  font: 600 15px/1 system-ui, sans-serif;
+}
+
+.readable .readable-round {
+  top: 30px;
+  left: 236px;
+  width: 64px;
+  height: 64px;
+  font: 500 26px/1 system-ui, sans-serif;
+}
+
+.readable .readable-card {
+  top: 128px;
+  left: 55px;
+  box-sizing: border-box;
+  width: 250px;
+  height: 132px;
+  padding: 18px 20px;
+  place-items: start;
+  font: 500 13px/1.3 system-ui, sans-serif;
+}
+
+.readable .readable-card strong {
+  display: block;
+  margin-top: 6px;
+  font: 700 44px/1 system-ui, sans-serif;
+  letter-spacing: -0.02em;
+}
+
+/* Ten pills over the article, in two columns. */
+.bench-ten {
+  width: 390px;
+  height: 420px;
+}
+
+.ten {
+  position: absolute;
+  inset: 24px 18px;
+  display: grid;
+  grid-template-columns: repeat(2, 168px);
+  gap: 22px 18px;
+  justify-content: center;
+}
+
+.bench-ten .gallery-pill:not([data-glass-renderer='webgl']) {
+  color: #10131a;
+}
+
+.inline-text {
+  position: absolute;
+  top: 40px;
+  left: 30px;
+  width: 300px;
+  margin: 0;
+  padding: 10px 12px;
+  color: #c0392b;
+  font: 600 16px/2.4 Georgia, 'Times New Roman', serif;
+}
+
+.inline-text a,
+.inline-text span {
+  padding: 4px 8px;
+  color: #10131a;
+}

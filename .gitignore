@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.next/
+next-env.d.ts
+apps/ssr-next/AGENTS.md
+test-results/
+playwright-report/
+coverage/
+*.tsbuildinfo
+.home/
+.DS_Store
+.claude/
+docs/screens/
+*.tgz

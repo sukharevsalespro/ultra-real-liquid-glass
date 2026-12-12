@@ -1,0 +1,9 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "paths": {
+      "ultra-real-liquid-glass": ["../../packages/ultra-real-liquid-glass/src/index.ts"],
+      "ultra-real-liquid-glass/webgl": ["../../packages/ultra-real-liquid-glass/src/webgl.ts"]
+    }
+  }
+}

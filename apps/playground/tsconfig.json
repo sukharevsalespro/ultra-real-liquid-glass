@@ -1,0 +1,13 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "types": ["node", "vite/client"],
+    "resolveJsonModule": true,
+    "paths": {
+      "ultra-real-liquid-glass": ["../../packages/ultra-real-liquid-glass/src/index.ts"],
+      "ultra-real-liquid-glass/demo-board": ["../../packages/ultra-real-liquid-glass/src/demo-board.tsx"],
+      "ultra-real-liquid-glass/webgl": ["../../packages/ultra-real-liquid-glass/src/webgl.ts"]
+    }
+  },
+  "include": ["src", "vite.config.ts"]
+}

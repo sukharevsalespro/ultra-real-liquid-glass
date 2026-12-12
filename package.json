@@ -1,0 +1,27 @@
+{
+  "name": "ultra-real-liquid-glass-monorepo",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@12.26.0",
+  "engines": {
+    "node": "^22.19.0 || ^24.11.0 || >=26.0.0"
+  },
+  "scripts": {
+    "dev": "pnpm --filter @urlg/playground run dev",
+    "typecheck": "pnpm -r run typecheck",
+    "lint": "eslint . --max-warnings 0",
+    "test": "pnpm -r run test",
+    "build": "pnpm -r run build",
+    "size": "pnpm --filter ultra-real-liquid-glass run size",
+    "e2e": "pnpm --filter @urlg/e2e run e2e",
+    "verify": "pnpm typecheck && pnpm lint && pnpm test && pnpm build && pnpm size && pnpm e2e"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.16.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "tsup": "^9.0.0",
+    "typescript": "~6.0.3",
+    "typescript-eslint": "^8.74.0"
+  }
+}
