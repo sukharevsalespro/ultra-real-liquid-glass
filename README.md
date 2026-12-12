@@ -1,6 +1,8 @@
 # Ultra Real Liquid Glass
 
-![Стеклянная кнопка и линза преломляют цветные полосы](docs/glass-motion.gif)
+![Стеклянная кнопка и линза преломляют цветные полосы](docs/glass-motion.webp)
+
+[Скачать видео · Full HD · 144 кадра/с](https://github.com/sukharevsalespro/ultra-real-liquid-glass/raw/refs/heads/main/docs/glass-1080p144.mp4)
 
 Стеклянные кнопки, панели и переключатели для **React 18 и 19**. Кромка преломляет фон, блик следует за курсором, а кнопка пружинит при нажатии.
 
